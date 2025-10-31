@@ -1,0 +1,10 @@
+{
+  "name": "mobile",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "expo": "^54.0.10",
+    "react-native": "^0.81.4"
+  }
+}

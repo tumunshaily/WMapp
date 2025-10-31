@@ -1,0 +1,8 @@
+{
+  "name": "full-stack-app",
+  "version": "0.0.1",
+  "description": "Application to post game reviews",
+  "main": "index.js",
+  "author": "Tumun Shaily",
+  "license": "MIT"
+}
